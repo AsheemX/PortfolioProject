@@ -1,0 +1,783 @@
+/* Extracted from admin.html - style block 1 */
+:root {
+  --primary-color: #2c3e50;
+  --secondary-color: #e74c3c;
+  --sidebar-width: 280px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f8f9fa;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+/* .logo-img {
+                height: 40px;
+            } */
+.logo-img {
+  height: 50px;
+  width: auto;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* شاشة الدخول - متجاوبة */
+.login-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px 20px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 576px) {
+  .login-container {
+    margin: 20px;
+    padding: 25px 15px;
+  }
+}
+
+/* الشريط الجانبي - تصميم متجاوب */
+.admin-sidebar {
+  background: var(--primary-color);
+  color: white;
+  min-height: 100vh;
+  padding: 0;
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: var(--sidebar-width);
+  z-index: 1000;
+  transform: translateX(0);
+  transition: transform 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .admin-sidebar {
+    transform: translateX(100%);
+    width: 85%;
+  }
+
+  .admin-sidebar.mobile-open {
+    transform: translateX(0);
+  }
+}
+
+.sidebar-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  display: none;
+}
+
+.sidebar-overlay.active {
+  display: block;
+}
+
+.admin-sidebar .nav-link {
+  color: white;
+  padding: 15px 20px;
+  border-bottom: 1px solid #34495e;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.admin-sidebar .nav-link:hover {
+  background: #34495e;
+  padding-right: 25px;
+}
+
+.admin-sidebar .nav-link.active {
+  background: var(--secondary-color);
+  border-right: 4px solid #fff;
+}
+
+/* الهيدر الرئيسي - متجاوب */
+.admin-header {
+  background: white;
+  border-bottom: 1px solid #dee2e6;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.mobile-menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--primary-color);
+  font-size: 24px;
+  padding: 5px 10px;
+}
+
+@media (max-width: 768px) {
+  .mobile-menu-btn {
+    display: block;
+  }
+}
+
+/* المحتوى الرئيسي */
+.main-content {
+  margin-right: var(--sidebar-width);
+  transition: margin-right 0.3s ease;
+  min-height: 100vh;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-right: 0;
+  }
+}
+
+/* منطقة رفع الملفات */
+.upload-area {
+  border: 2px dashed #007bff;
+  border-radius: 15px;
+  padding: 30px 20px;
+  text-align: center;
+  background: #f8f9fa;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+@media (max-width: 576px) {
+  .upload-area {
+    padding: 20px 15px;
+  }
+
+  .upload-area h5 {
+    font-size: 16px;
+  }
+
+  .upload-area p {
+    font-size: 14px;
+  }
+}
+
+.upload-area:hover {
+  background: #e3f2fd;
+  border-color: #0056b3;
+}
+
+.upload-area.dragover {
+  background: #d1ecf1;
+  border-color: #17a2b8;
+}
+
+/* بطاقات المشاريع */
+.project-card {
+  border: 1px solid #dee2e6;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.project-image {
+  height: 200px;
+  object-fit: cover;
+  border-radius: 15px 15px 0 0;
+  width: 100%;
+}
+
+@media (max-width: 576px) {
+  .project-image {
+    height: 160px;
+  }
+}
+
+/* الأزرار */
+.btn-custom {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  border: none;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+  background: linear-gradient(135deg, #c0392b 0%, #e74c3c 100%);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(231, 76, 60, 0.3);
+}
+
+.btn-custom:active {
+  transform: translateY(0);
+}
+
+/* التبويبات */
+.tab-content {
+  display: none;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#projects-tab {
+  display: block;
+}
+
+/* إخفاء لوحة التحكم في البداية */
+#adminPanel {
+  display: none;
+}
+
+/* حالة الرفع */
+.upload-status {
+  padding: 12px 15px;
+  border-radius: 10px;
+  margin: 10px 0;
+  text-align: center;
+  font-size: 14px;
+}
+
+.upload-status.success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.upload-status.error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.upload-status.info {
+  background: #d1ecf1;
+  color: #0c5460;
+  border: 1px solid #bee5eb;
+}
+
+.upload-status.warning {
+  background: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeaa7;
+}
+
+/* تحسينات للهواتف */
+@media (max-width: 768px) {
+  .container-fluid {
+    padding: 0 15px;
+  }
+
+  .card {
+    margin-bottom: 15px;
+  }
+
+  .btn-lg {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  h4,
+  h5,
+  h6 {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .d-flex.justify-content-between {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .filter-buttons {
+    width: 100%;
+  }
+
+  .form-select {
+    width: 100% !important;
+  }
+
+  .text-center .btn {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
+
+/* تحسينات للأجهزة اللوحية */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .admin-sidebar {
+    width: 250px;
+  }
+
+  .main-content {
+    margin-right: 250px;
+  }
+}
+
+/* تحسينات التمرير على الهاتف */
+.mobile-scroll {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* تحسينات النماذج */
+.form-control,
+.form-select {
+  border-radius: 10px;
+  padding: 8px 15px;
+  border: 2px solid #e9ecef;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.1);
+}
+
+/* تحسينات البطاقات */
+.card {
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card-header {
+  border-radius: 15px 15px 0 0 !important;
+  padding: 20px;
+  font-weight: 600;
+}
+
+/* تحسينات النص */
+.text-muted {
+  font-size: 13px;
+}
+
+/* تحسينات الأيقونات */
+.fa-3x {
+  font-size: 2.5em;
+}
+
+@media (max-width: 576px) {
+  .fa-3x {
+    font-size: 2em;
+  }
+}
+
+.loading-spinner {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #3498db;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* إحصائيات سريعة - تصميم جديد */
+.stats-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.stats-card.success {
+  background: linear-gradient(135deg, #56ab2f 0%, #a8e6cf 100%);
+}
+
+.stats-card.warning {
+  background: linear-gradient(135deg, #f7971e 0%, #ffd200 100%);
+}
+
+.stats-card.info {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+}
+
+/* تحسينات قسم الإعدادات */
+.settings-section {
+  margin-bottom: 25px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border: 1px solid #e9ecef;
+}
+
+.settings-section h6 {
+  color: var(--primary-color);
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--secondary-color);
+}
+
+.user-list {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.user-item {
+  padding: 10px 15px;
+  border: 1px solid #dee2e6;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background: white;
+}
+
+.forgot-password-link {
+  color: #007bff;
+  text-decoration: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.forgot-password-link:hover {
+  text-decoration: underline;
+}
+
+/* Extracted inline style 105 */
+.extracted-inline-style-admin-105 {
+  display: none;
+}
+
+/* Extracted inline style 106 */
+.extracted-inline-style-admin-106 {
+  display: none;
+}
+
+/* Extracted inline style 107 */
+.extracted-inline-style-admin-107 {
+  max-height: 200px;
+  width: auto;
+}
+
+/* Extracted inline style 166 */
+.extracted-inline-style-admin-166 {
+  height: 300px;
+}
+
+
+/* صفحة تسجيل الدخول - تحديث التصميم */
+.login-page {
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 18px;
+  background: linear-gradient(135deg, #f4f6f9 0%, #e8edf3 52%, #f8f9fb 100%);
+}
+
+.login-container {
+  width: min(100%, 430px);
+  max-width: 430px;
+  margin: 0;
+  padding: 38px 36px 28px;
+  background: #fff;
+  border: 1px solid rgba(44, 62, 80, .08);
+  border-radius: 22px;
+  box-shadow: 0 18px 55px rgba(44, 62, 80, .12);
+  animation: loginCardIn .45s ease both;
+}
+
+@keyframes loginCardIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  margin-bottom: 30px;
+  color: var(--primary-color);
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.login-logo {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #eef1f4;
+}
+
+.login-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.login-heading h1 {
+  color: var(--primary-color);
+  font-size: 25px;
+  font-weight: 750;
+  margin-bottom: 8px;
+}
+
+.login-heading p {
+  color: #7b8794;
+  font-size: 14px;
+  margin: 0;
+}
+
+.login-field .form-label {
+  display: block;
+  color: #34495e;
+  font-size: 13px;
+  font-weight: 650;
+  margin-bottom: 8px;
+}
+
+.login-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.login-input-wrap > i:first-child {
+  position: absolute;
+  right: 15px;
+  color: #9aa5b1;
+  z-index: 2;
+  font-size: 14px;
+  pointer-events: none;
+}
+
+.login-input-wrap .form-control {
+  height: 49px;
+  padding: 10px 43px 10px 14px;
+  border: 1px solid #e2e7ec;
+  border-radius: 11px;
+  background: #fbfcfd;
+  color: var(--primary-color);
+  font-size: 14px;
+  box-shadow: none;
+}
+
+.login-input-wrap .form-control:focus {
+  background: #fff;
+  border-color: var(--secondary-color);
+  box-shadow: 0 0 0 3px rgba(231, 76, 60, .10);
+}
+
+.login-input-wrap .form-control::placeholder {
+  color: #aab3bd;
+}
+
+.password-input-wrap .form-control {
+  padding-left: 48px;
+}
+
+.password-toggle {
+  position: absolute;
+  left: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 8px;
+  color: #84919e;
+  background: transparent;
+  transition: color .2s ease, background .2s ease;
+}
+
+.password-toggle:hover,
+.password-toggle:focus-visible {
+  color: var(--primary-color);
+  background: #f0f2f5;
+  outline: none;
+}
+
+.login-options {
+  display: flex;
+  justify-content: flex-start;
+  margin: 3px 0 20px;
+}
+
+.remember-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #687583;
+  font-size: 13px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.remember-option input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--secondary-color);
+  cursor: pointer;
+}
+
+.login-submit {
+  min-height: 49px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 11px;
+  font-size: 15px;
+  font-weight: 700;
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+
+.login-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(192, 57, 43, .20);
+  filter: brightness(1.03);
+}
+
+.login-submit:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.login-submit:disabled {
+  cursor: wait;
+  opacity: .8;
+  transform: none;
+}
+
+.back-to-site {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: fit-content;
+  margin: 23px auto 0;
+  color: #667482;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: color .2s ease, gap .2s ease;
+}
+
+.back-to-site:hover {
+  color: var(--secondary-color);
+  gap: 12px;
+}
+
+.login-footer {
+  margin: 22px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid #edf0f3;
+  color: #a0aab4;
+  text-align: center;
+  font-size: 11px;
+}
+
+.login-toast-container {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 3000;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: min(360px, calc(100vw - 32px));
+  pointer-events: none;
+}
+
+.login-toast {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 14px 16px;
+  color: #fff;
+  background: #34495e;
+  border-radius: 12px;
+  box-shadow: 0 10px 28px rgba(20, 30, 40, .18);
+  font-size: 13px;
+  opacity: 0;
+  transform: translateY(-8px);
+  transition: opacity .22s ease, transform .22s ease;
+}
+
+.login-toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.login-toast.success { background: #23845b; }
+.login-toast.error { background: #c0392b; }
+.login-toast.info { background: #2c6e9b; }
+.login-toast i { font-size: 17px; }
+
+@media (max-width: 576px) {
+  .login-page {
+    padding: 20px 14px;
+  }
+
+  .login-container {
+    padding: 30px 22px 24px;
+    border-radius: 18px;
+  }
+
+  .login-brand {
+    margin-bottom: 25px;
+  }
+
+  .login-heading h1 {
+    font-size: 23px;
+  }
+
+  .login-toast-container {
+    top: 12px;
+    left: 12px;
+    right: 12px;
+    width: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .login-container,
+  .login-toast,
+  .login-submit,
+  .back-to-site {
+    animation: none !important;
+    transition: none !important;
+  }
+}

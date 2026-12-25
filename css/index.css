@@ -1,0 +1,407 @@
+/* Extracted from index.html - style block 1 */
+:root {
+            /* --primary-color: #2c3e50; */
+            --primary-color: #041e42;
+            --secondary-color: #e74c3c;
+            --accent-color: #3498db;
+            --light-bg: #f8f9fa;
+        }
+
+        /* التصميم العام */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            text-align: right;
+            padding-top: 80px;
+        }
+
+        /* شريط التنقل */
+        .navbar {
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+            background-color: white !important;
+            padding: 10px 0;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-img {
+            height: 50px;
+            width: auto;
+        }
+
+        .nav-link {
+            font-weight: 500;
+            margin: 0 5px;
+            color: var(--primary-color) !important;
+        }
+
+        .nav-link:hover {
+            color: var(--secondary-color) !important;
+        }
+
+        /* الكاروسيل */
+        .carousel {
+            margin-top: -80px;
+        }
+
+        .carousel-item {
+            height: 100vh;
+            min-height: 600px;
+            position: relative;
+        }
+
+        .carousel-item img {
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+        }
+
+        .carousel-caption {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 40px;
+            border-radius: 15px;
+            bottom: 20%;
+            right: 10%;
+            left: 10%;
+            text-align: center;
+        }
+
+        .carousel-caption h3 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #fff;
+            font-weight: 700;
+        }
+
+        .carousel-caption p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        .carousel-caption .btn {
+            margin: 5px;
+        }
+
+        /* الأقسام */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            position: relative;
+            margin-bottom: 3rem;
+            padding-bottom: 1rem;
+            text-align: center;
+            font-weight: 700;
+            color: var(--primary-color);
+            font-size: 2.5rem;
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            right: 50%;
+            transform: translateX(50%);
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--secondary-color), var(--accent-color));
+            border-radius: 2px;
+        }
+
+        /* البطاقات */
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            margin-bottom: 30px;
+            height: 100%;
+        }
+       
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .card .card-body .btn {
+             display: inline-block;
+            margin-top: 0.938rem;
+            padding: 0.5rem 1.25rem;
+            background: #f8f9fa;
+            color: #e74c3c;
+            border-radius: 1.563rem;
+            border-color:#dbdcdd ;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        .card .card-body:hover .btn {
+            
+            /* background-color: brown;          */
+            background: #e74c3c;
+            color: white;
+            /* background: var(--secondary-color) !important; */
+        }
+
+        .service-icon {
+            font-size: 5rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            margin-top: 20px;
+        }
+
+        .card-title {
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        /* الأزرار */
+        .btn-custom {
+            background: linear-gradient(135deg, var(--secondary-color) 0%, #c0392b 100%);
+            border: none;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+        }
+
+        .btn-custom:hover {
+            background: linear-gradient(135deg, #c0392b 0%, var(--secondary-color) 100%);
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(231, 76, 60, 0.4);
+        }
+
+        /* قسم المقدمة */
+        .intro-section {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        }
+
+        /* قسم الخدمات */
+        .services-section {
+            background: white;
+        }
+
+        /* قسم المشاريع */
+        .projects-section {
+            background: linear-gradient(135deg, #061453 0%, #130620 100%);
+            color: white;
+        }
+
+        .projects-section .section-title {
+            color: white;
+        }
+
+        .projects-section .section-title:after {
+            background: linear-gradient(90deg, #fff, #f8f9fa);
+        }
+
+        /* زر اضافي داخل كل شريحة */
+        .feature-link {
+            display: inline-block;
+            margin-top: 0.938rem;
+            padding: 0.5rem 1.25rem;
+            background: #f8f9fa;
+            color: #e74c3c;
+            border-radius: 1.563rem;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+        .feature-item:hover .feature-link {
+            background: #e74c3c;
+            color: white;
+        }
+
+        /* المعرض */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        .container .text-center .btn{
+            display: inline-block;
+            margin-top: 0.938rem;
+            padding: 0.5rem 1.25rem;
+            background: #f8f9fa;
+            color: #e74c3c;
+            border-radius: 1.563rem;
+            font-size: 1.1rem;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        .container .text-center .btn:hover {
+            background: #e74c3c;
+            color: white;
+        }
+        .feature-item {
+            text-align: center;
+            padding: 30px 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .feature-item:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.2);
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .feature-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 20px;
+            border: 5px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .feature-item:hover .feature-image {
+            transform: scale(1.1);
+            border-color: white;
+        }
+
+        .feature-title {
+            font-weight: 700;
+            color: white;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .feature-description {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 0;
+        }
+
+        /* التذييل */
+        .footer {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 50px 0 20px;
+        }
+
+        .footer h5 {
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .footer a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer a:hover {
+            color: white;
+        }
+
+        /* أيقونة الواتساب */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            left: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            border: none;
+            transition: all 0.3s ease;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            background-color: whitesmoke;
+            /* background-color: #128C7E; */
+            color: #25d366;
+            /* color: white; */
+            text-decoration: none;
+        }
+
+        /* تحسينات التجاوب */
+        @media (max-width: 768px) {
+            body {
+                padding-top: 70px;
+            }
+
+            .carousel-item {
+                height: 70vh;
+                min-height: 400px;
+            }
+
+            .carousel-caption {
+                padding: 20px;
+                bottom: 10%;
+                right: 5%;
+                left: 5%;
+            }
+
+            .carousel-caption h3 {
+                font-size: 1.8rem;
+            }
+
+            .carousel-caption p {
+                font-size: 1rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .navbar-brand {
+                font-size: 1.2rem;
+            }
+
+            .logo-img {
+                height: 40px;
+            }
+
+            .carousel-item {
+                height: 75vh;
+                min-height: 300px;
+            }
+
+            .carousel-caption h3 {
+                font-size: 1.5rem;
+            }
+        }

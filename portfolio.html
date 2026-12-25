@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <!-- تحسين وسوم SEO للمعرض -->
+    <meta
+        content="معرض اعمال - شاهد أحدث أعمالنا في عزل الخزانات، الأسطح، ومواقف السيارات بالإيبوكسي، وخدمات جلي وتلميع الرخام. شاهد أحدث أعمالنا المنفذة بأعلى جودة في السعودية."
+        name="description" />
+    <meta
+        content="عزل خزانات الرياض, عزل أسطح, إيبوكسي مواقف سيارات, جلي رخام, تلميع رخام, عزل مائي, عزل حراري, شركة عزل, معرض اعمال, Portfolio, مقاول عزل, خدمات بناء"
+        name="keywords" />
+    <meta content="معرض اعمال | Portfolio" name="author" />
+    <!-- تحسين تحميل CSS -->
+    <link as="style" data-inline-event-load="portfolio-event-1" href="css/bootstrap.rtl.min.css" rel="preload" />
+    <link as="style" data-inline-event-load="portfolio-event-2"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="preload" />
+    <noscript>
+        <link href="css/bootstrap.min.css" rel="stylesheet" />
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    </noscript>
+    <title>معرض اعمال | Portfolio | عزل خزانات، أسطح، مواقف، جلي رخام، تلميع رخام - السعودية</title>
+    <!-- Structured Data لتحسين SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "معرض اعمال | Portfolio",
+        "description": "معرض يضم أحدث مشاريع العزل والجلي والتلميع التي تم تنفيذها بواسطة معرض اعمال | Portfolio",
+        "url": "https://www.al-moheeb.com/portfolio.html",
+        "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 12,
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "مشاريع عزل الخزانات"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "name": "مشاريع عزل الأسطح"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 3,
+                    "name": "مشاريع إيبوكسي المواقف"
+                },
+                {
+                    "@type": "ListItem",
+                    "position": 4,
+                    "name": "مشاريع جلي وتلميع الرخام"
+                }
+            ]
+        }
+    }
+    </script>
+    <link href="css/portfolio.css?v=2" rel="stylesheet" />
+    <script src="js/portfolio-events.js"></script>
+</head>
+
+<body>
+    <!-- Modal لتكبير الصور -->
+    <div class="image-modal" id="imageModal">
+        <span class="close-modal">×</span>
+        <img class="image-modal-content" id="modalImage" />
+    </div>
+    <!-- شريط التنقل المحدث -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <!-- ضع شعارك هنا -->
+                <img alt="معرض اعمال | Portfolio" class="logo-img" src="images/logo.jpg" />
+                <!-- <i class="fas fa-hard-hat text-warning me-2"></i> -->
+                معرض اعمال | Portfolio
+            </a>
+            <button class="navbar-toggler" data-bs-target="#navbarNav" data-bs-toggle="collapse" type="button">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+                    <!-- <li class="nav-item"><a class="nav-link" href="about.html">من نحن</a></li> -->
+                    <li class="nav-item"><a class="nav-link" href="index.html#services">خدماتنا</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="portfolio.html">معرض الأعمال</a></li>
+                </ul>
+                <div class="d-flex">
+                    <a class="btn btn-outline-primary me-2" href="tel:+967774571777">
+                        <i class="fas fa-phone me-1"></i> اتصل الآن
+                    </a>
+                    <a class="btn btn-outline-secondary" href="asheem.malek@gmail.com">
+                        <i class="fas fa-envelope me-1"></i> إرسال بريد
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- قسم الأعمال السابقة -->
+    <section class="portfolio-section">
+        <div class="container">
+            <h1 class="text-center section-title">معرض مشاريعنا</h1>
+            <p class="text-center lead mb-5">نفخر بعرض مجموعة مميزة من مشاريع العزل والجلي التي قمنا بتنفيذها بدقة
+                واحترافية
+                عالية</p>
+            <!-- رسالة حالة -->
+            <div class="status-message extracted-inline-style-portfolio-43" id="statusMessage"></div>
+            <!-- أزرار التصفية المحدثة -->
+            <div class="filter-buttons text-center">
+                <button class="btn btn-outline-primary active-filter" data-filter="all">جميع المشاريع</button>
+                <button class="btn btn-outline-primary" data-filter="tank-insulation">عزل الخزانات</button>
+                <button class="btn btn-outline-primary" data-filter="roof-insulation">عزل الأسطح</button>
+                <button class="btn btn-outline-primary" data-filter="epoxy">إيبوكسي المواقف</button>
+                <button class="btn btn-outline-primary" data-filter="marble"> أعمال الرخام </button>
+            </div>
+            <!-- رسالة عدم وجود مشاريع -->
+            <div class="no-projects-message" id="noProjectsMessage">
+                <i class="fas fa-images fa-4x text-muted mb-4"></i>
+                <h4 class="text-muted mb-3">لا توجد مشاريع حالياً</h4>
+                <p class="text-muted mb-4">سيتم عرض المشاريع قريباً</p>
+                <a class="btn btn-primary" href="index.html#services">
+                    <i class="fas fa-arrow-right me-2"></i>تعرف على خدماتنا
+                </a>
+            </div>
+            <!-- معرض الأعمال -->
+            <div class="row" id="portfolio-grid">
+                <!-- سيتم ملؤها تلقائياً من قاعدة البيانات -->
+            </div>
+            <!-- قسم الاتصال السريع -->
+            <div class="text-center mt-5 pt-4">
+                <h4 class="mb-3">هل أعجبك ما رأيت؟</h4>
+                <p class="text-muted mb-4">تواصل معنا الآن لتحصل على خدمة مماثلة لمشروعك</p>
+                <div class="d-flex justify-content-center flex-wrap gap-3">
+                    <a class="btn btn-primary btn-lg" href="tel:+967774571777">
+                        <i class="fas fa-phone me-2"></i> اتصل بنا
+                    </a>
+                    <a class="btn btn-success btn-lg" href="https://wa.me/967774571777" target="_blank">
+                        <i class="fab fa-whatsapp me-2"></i> تواصل عبر واتساب
+                    </a>
+                    <a class="btn btn-outline-primary btn-lg" href="index.html#services">
+                        <i class="fas fa-info-circle me-2"></i> تعرف على الخدمات
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- التذييل المحدث -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>معرض اعمال | Portfolio</h5>
+                    <p> مختصون في تقديم حلول العزل المائي والحراري وجلي وتلميع الرخام بجودة عالية وأسعار منافسة.</p>
+                    <div class="social-links">
+                        <a class="me-2 text-decoration-none" href="https://facebook.com" target="_blank">
+                            <i class="fab fa-facebook-f text-primary fa-lg"></i>
+                        </a>
+                        <a class="me-2 text-decoration-none" href="https://twitter.com" target="_blank">
+                            <i class="fab fa-twitter text-info fa-lg"></i>
+                        </a>
+                        <a class="me-2 text-decoration-none" href="https://instagram.com" target="_blank">
+                            <i class="fab fa-instagram text-danger fa-lg"></i>
+                        </a>
+                        <a class="text-decoration-none" href="https://wa.me/967774571777" target="_blank">
+                            <i class="fab fa-whatsapp text-success fa-lg"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-6 mb-4">
+                    <h5>روابط سريعة</h5>
+                    <ul class="list-unstyled">
+                        <li><a class="text-decoration-none" href="index.html">الرئيسية</a></li>
+                        <!-- <li><a href="about.html" class="text-decoration-none">من نحن</a></li> -->
+                        <li><a class="text-decoration-none" href="index.html#services">خدماتنا</a></li>
+                        <li><a class="text-decoration-none" href="portfolio.html">معرض الأعمال</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-6 mb-4">
+                    <h5>خدماتنا</h5>
+                    <ul class="list-unstyled">
+                        <li><a class="text-decoration-none" href="portfolio.html?category=tank-insulation">عزل خزانات
+                                المياه</a></li>
+                        <li><a class="text-decoration-none" href="portfolio.html?category=roof-insulation">عزل الأسطح
+                                والمباني</a></li>
+                        <li><a class="text-decoration-none" href="portfolio.html?category=epoxy">إيبوكسي مواقف
+                                السيارات</a></li>
+                        <li><a class="text-decoration-none" href="portfolio.html?category=marble"> جلي وتلميع الرخام
+                            </a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5>اتصل بنا</h5>
+                    <address>
+                        <p class="mb-2">الهاتف: <a class="text-decoration-none"
+                                href="tel:+967774571777">+967774571777</a></p>
+                        <p class="mb-0">البريد الإلكتروني: <a class="text-decoration-none"
+                                href="asheem.malek@gmail.com">asheem.malek@gmail.com</a></p>
+                    </address>
+                    <div class="mt-3">
+                        <a class="btn btn-success btn-sm me-2" href="https://wa.me/967774571777" target="_blank">
+                            <i class="fab fa-whatsapp me-1"></i> واتساب
+                        </a>
+                        <a class="btn btn-primary btn-sm" href="tel:+967774571777">
+                            <i class="fas fa-phone me-1"></i> اتصل
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0">تطوير المهندس : </p>
+                    <p class="mb-0"> اشيم مالك | Email: asheem.malek@gmail.com</p><br />
+
+                </div>
+                <div class="col-12 text-center">
+                    <p class="mb-0">© 2027 معرض اعمال | Portfolio. جميع الحقوق محفوظة.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <a aria-label="تواصل معنا عبر واتساب" class="whatsapp-float" href="https://wa.me/967774571777" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <script defer="" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/portfolio-01.js"></script>
+</body>
+
+</html>
